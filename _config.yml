@@ -1,13 +1,13 @@
 # Site Specific Configuration
-name: LightSpeed
-description: A simple Jekyll theme
-url: https://example.com
-author: tajacks
-timezone: America/Toronto
-timezone_short: ET
+name: Artur Kovalenko
+description: My personal website
+url: https://akovalenko03.github.io
+author: Artur Kovalenko
+timezone: Europe/Kyiv
+timezone_short: EET
 
 # Keywords
-keywords: ['seo', 'key', 'words']
+keywords: ['ukrainian developer', 'ukraine', 'ukrainian in finland', 'artur kovalenko', 'akovalenko03']
 
 # Analytics (Plausible requires sign-up)
 analytics:
